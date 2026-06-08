@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jogo de Adivinhação de Números</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap">
+</head>
+<body>
+
+    <main class="jogo-container">
+        <header>
+            <h1>Mentalist Game</h1>
+            <p class="instrucoes">Tente adivinhar o número secreto que está escondido entre <strong>1 e 100</strong>.</p>
+        </header>
+
+        <section class="painel-palpite">
+            <div class="grupo-input">
+                <input type="number" id="palpite" min="1" max="100" placeholder="Digite seu número aqui" required>
+            </div>
+            
+            <div class="botoes-container">
+                <button type="button" id="btn-chutar">Chutar</button>
+                <button type="button" id="btn-reiniciar" class="oculto">Jogar Novamente</button>
+            </div>
+        </section>
+
+        <section class="painel-status">
+            <p id="mensagem-dica" class="mensagem-status">Boa sorte! Faça o seu primeiro palpite.</p>
+            <div class="tentativas-box">
+                Tentativas restantes: <span id="num-tentativas">10</span>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
